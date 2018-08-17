@@ -3,4 +3,4 @@ Welcome to the xss-practice wiki!
 ## level 3
 --!><script>prompt(1)</script>
 
-## level 4
+## [level 4](http://prompt.ml/4)
